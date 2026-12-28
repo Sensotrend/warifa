@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 40 850 561">
+  <!-- A coloured arc in the style of WARIFA's gauge -->
+  <path fill="#73bb6c" d="M45.0 366.1A440 440 0 0 1 158.9 168.9L231.0 241.0A338 338 0 0 0 143.5 392.5Z"/>
+  <path fill="#a0cb7b" d="M158.9 168.9A440 440 0 0 1 356.1 55.0L382.5 153.5A338 338 0 0 0 231.0 241.0Z"/>
+  <path fill="#fcd040" d="M356.1 55.0A440 440 0 0 1 583.9 55.0L557.5 153.5A338 338 0 0 0 382.5 153.5Z"/>
+  <path fill="#f08151" d="M583.9 55.0A440 440 0 0 1 781.1 168.9L709.0 241.0A338 338 0 0 0 557.5 153.5Z"/>
+  <path fill="#ea5564" d="M781.1 168.9A440 440 0 0 1 895.0 366.1L796.5 392.5A338 338 0 0 0 709.0 241.0Z"/>
+  <!-- Sensotrend's circle: outer radius 55, inner radius 40, scaled -->
+  <circle cx="470" cy="480" r="104.5" fill="none" stroke="#17458d" stroke-width="33"/>
+</svg>
